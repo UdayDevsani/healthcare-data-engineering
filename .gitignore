@@ -221,3 +221,47 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Healthcare Data Engineering Project
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+credentials/
+secrets/
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# Local configuration
+config/local.yaml
+config/local.json
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Healthcare datasets
+data/raw/
+data/processed/
+data/rejected/
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+
+# Airflow local files
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+
+# IDE settings
+.vscode/
+.idea/
